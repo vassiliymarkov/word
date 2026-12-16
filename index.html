@@ -13,12 +13,20 @@
 <body>
     <main class="wraper">
         <div class="subwraper">
-            <div class="title">
-                HOW MUCH DOES YOUR WORD COST?
-            </div>
+            <header class="header">
+                <a href="index.html">
+                    <div>
+                        OneWordMore
+                    </div>
+                </a>
+                <div class="title">
+                    HOW MUCH DOES YOUR WORD COST?
+                </div>
+            </header>
+
             <section class="current">
                 <div class="current__word">
-                    HowMuchDoesYourWordV
+                    HowMuchDoesYour
                 </div>
                 <div class="current__subtitle">
                     CURRENT WORD
@@ -98,27 +106,27 @@
                 <label for="name"></label>
                 <input type="text" name="name" id="name" placeholder="Your name or company">
                 <span class="warning" id="name-warning">Only Latin letters, apostrophes and tires are allowed</span>
-                
+
                 <label for="link"></label>
                 <input type="text" name="link" id="link" placeholder="Link to your site or social">
                 <span class="warning" id="link-warning">Please enter a valid link</span>
-                
+
                 <label for="email"></label>
                 <input type="email" name="email" id="email" placeholder="Your email (required)" required>
                 <span class="warning" id="email-warning">Please enter a valid email</span>
-                
+
                 <label for="terms" class="checkbox">
                     <input type="checkbox" name="terms" id="terms" class="checkbox__input">
                     <span class="checkbox__text">I have read and agree to the Terms & Conditions</span>
                 </label>
-                
+
                 <label for="refuse" class="checkbox">
                     <input type="checkbox" name="refuse" id="refuse" class="checkbox__input">
                     <span class="checkbox__text">I expressly request that the service begin immediately, before the end
                         of the 14-day withdrawal period. I acknowledge that I may lose my right of withdrawal once the
                         service has been fully performed</span>
                 </label>
-               
+
                 <button type="submit" id="pay-btn">Pay now</button>
                 <button type="button" id="cancel-btn">Cancel</button>
             </form>
