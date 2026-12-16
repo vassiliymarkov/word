@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>One word more</title>
+</head>
+
+<body>
+    <main class="footer-pages">
+        <div class="subwraper">
+            <section class="footer-pages__article">
+                <h1>Something doesn't belong here?</h1>
+                <p>We want OneWordMore to remain an open experiment, but not every submission deserves a place in the
+                    spotlight.</p>
+                <p>If you believe a word or its associated information violates our rules, you can report it.</p>
+
+                <h2>What can be reported?</h2>
+                <ul>
+                    <li>Hate speech or discriminatory content.</li>
+                    <li>Extremist propaganda</li>
+                    <li>Offensive or abusive content.</li>
+                    <li>Misleading or fraudulent information.</li>
+                    <li>Copyright or other legal violations.</li>
+                    <li>Other inappropriate content.</li>
+                </ul>
+
+                <h2>After submitting</h2>
+                <p>Every report is taken into consideration.</p>
+                <p>Submitting a report does not automatically remove the content. The website administrator will review
+                    the complaint and take appropriate action when necessary.</p>
+
+                <h2>Report form</h2>
+                <form action="report.php" method="post" id="report-form">
+                    <label for="word">Word concerned</label>
+                    <input type="text" name="word" id="word">
+                    <label for="reason">Reason for reporting</label>
+                    <select name="reason" id="reason" required>
+                        <option value="" disabled selected>Please select</option>
+                        <option value="Discriminatory content.">Hate speech or discriminatory content</option>
+                        <option value="Extremist propaganda">Extremist propaganda</option>
+                        <option value="Abusive content">Offensive or abusive content</option>
+                        <option value="Fraudulent information">Misleading or fraudulent information</option>
+                        <option value="Legal violations">Copyright or other legal violations</option>
+                        <option value="Other">Other inappropriate content</option>
+                    </select>
+                    <label for="additional">Additional information</label>
+                    <textarea name="additional" id="additional"></textarea>
+                    <label for="email">Email address</label>
+                    <input type="email">
+                    <button type="submit" id="report-btn">Submit report</button>
+                </form>
+
+                <h2>Thank you for helping keep OneWordMore fair and respectful!</h2>
+            </section>
+        </div>
+    </main>
+    <hr>
+    <footer class="footer">
+        <ul>
+            <li><a href="about.html" class="footer__link">About</a></li>
+            <li><a href="how-it-works.html" class="footer__link">How it works</a></li>
+            <li><a href="archive.html" class="footer__link">Archive</a></li>
+            <li><a href="legal.html" class="footer__link">Legal</a></li>
+            <li><a href="privacy.html" class="footer__link">Privacy</a></li>
+            <li><a href="terms.html" class="footer__link">Terms & Conditions</a></li>
+            <li><a href="report.html" class="footer__link" id="report">Report a word</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

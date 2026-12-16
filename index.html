@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>One word more</title>
+</head>
+
+<body>
+    <main class="wraper">
+        <div class="subwraper">
+            <div class="title">
+                HOW MUCH DOES YOUR WORD COST?
+            </div>
+            <section class="current">
+                <div class="current__word">
+                    HowMuchDoesYourWordV
+                </div>
+                <div class="current__subtitle">
+                    CURRENT WORD
+                </div>
+                <div class="current__name">
+                    <a href="#" class="current__name-link" target="_blank">Croix-Rouge française</a>
+                </div>
+                <div class="current__price" id="open-modal" role="button" tabindex="0">
+                    Replace it for €<span id="current-price">694</span>
+                </div>
+            </section>
+
+            <section class="previous">
+                <div class="previous__word">
+                    Freedom
+                </div>
+                <div class="previous__price">
+                    Replaced for € 19
+                </div>
+            </section>
+
+            <section class="before-previous">
+                <div class="before-previous__word">
+                    Chaos
+                </div>
+                <div class="before-previous__price">
+                    Replaced for € 18
+                </div>
+            </section>
+
+            <section class="archive">
+                <div class="archive__title">
+                    The past never disappears
+                </div>
+                <div class="archive__subtitle">
+                    Every word leaves a trace
+                </div>
+                <div class="archive__link">
+                    Explore the archive
+                </div>
+            </section>
+        </div>
+    </main>
+    <hr>
+    <footer class="footer">
+        <ul>
+            <li><a href="about.html" class="footer__link">About</a></li>
+            <li><a href="how-it-works.html" class="footer__link">How it works</a></li>
+            <li><a href="archive.html" class="footer__link">Archive</a></li>
+            <li><a href="legal.html" class="footer__link">Legal</a></li>
+            <li><a href="privacy.html" class="footer__link">Privacy</a></li>
+            <li><a href="terms.html" class="footer__link">Terms & Conditions</a></li>
+            <li><a href="report.html" class="footer__link" id="report">Report a word</a></li>
+        </ul>
+    </footer>
+
+    <!-- REPLACE WORD MODAL -->
+    <dialog id="word-modal">
+        <section class="word-modal__content">
+            <div class="word-modal__word" id="current-word">
+
+            </div>
+            <div class="word-modal__subtitle">
+                Your word
+            </div>
+            <div class="word-modal__name" id="current-name">
+
+            </div>
+            <div class="word-modal__price" id="your-price">
+                Replace it for €
+            </div>
+
+            <form action="replace.php" method="post" id="word-modal__form">
+                <label for="word"></label>
+                <input type="text" name="word" id="word" placeholder="Your word (required)" required>
+                <span class="warning" id="word-warning">Only Latin letters and apostrophes are allowed</span>
+                <label for="name"></label>
+                <input type="text" name="name" id="name" placeholder="Your name or company">
+                <span class="warning" id="name-warning">Only Latin letters, apostrophes and tires are allowed</span>
+                
+                <label for="link"></label>
+                <input type="text" name="link" id="link" placeholder="Link to your site or social">
+                <span class="warning" id="link-warning">Please enter a valid link</span>
+                
+                <label for="email"></label>
+                <input type="email" name="email" id="email" placeholder="Your email (required)" required>
+                <span class="warning" id="email-warning">Please enter a valid email</span>
+                
+                <label for="terms" class="checkbox">
+                    <input type="checkbox" name="terms" id="terms" class="checkbox__input">
+                    <span class="checkbox__text">I have read and agree to the Terms & Conditions</span>
+                </label>
+                
+                <label for="refuse" class="checkbox">
+                    <input type="checkbox" name="refuse" id="refuse" class="checkbox__input">
+                    <span class="checkbox__text">I expressly request that the service begin immediately, before the end
+                        of the 14-day withdrawal period. I acknowledge that I may lose my right of withdrawal once the
+                        service has been fully performed</span>
+                </label>
+               
+                <button type="submit" id="pay-btn">Pay now</button>
+                <button type="button" id="cancel-btn">Cancel</button>
+            </form>
+        </section>
+    </dialog>
+
+    <script src="assets/scripts/script.js" defer></script>
+
+</body>
+
+</html>

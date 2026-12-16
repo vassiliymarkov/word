@@ -1,0 +1,651 @@
+/** FONTS **/
+
+@font-face {
+    font-family: 'IBM Plex Mono';
+    src: url('../fonts/IBMPlexMono-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBM Plex Mono';
+    src: url('../fonts/IBMPlexMono-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Medium.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    background-color: #000000;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    height: auto;
+}
+
+body,
+div {
+    padding: 0;
+    margin: 0;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+input,
+textarea,
+div {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wraper {
+    margin: 0 auto;
+    min-width: 300px;
+    max-width: 580px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.subwraper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    /* max-height: 1080px; */
+}
+
+.title {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: clamp(16px, 2.9vw, 36px);
+    font-weight: 600;
+    width: 100%;
+    text-align: center;
+    color: #FFFFFF;
+    opacity: 0.5;
+    margin-top: 30px;
+    white-space: nowrap;
+}
+
+.current {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    margin-top: clamp(20px, 6vw, 100px);
+    padding: 0 5px 0 5px;
+}
+
+.current__word {
+    font-size: clamp(36px, 11vw, 50px);
+    font-weight: 600;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    /* white-space: nowrap; */
+}
+
+.current__subtitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #009D0A;
+    /* margin-top: clamp(15px, 2vw, 30px); */
+}
+
+.current__name {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.linked {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.current__name-link {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.current__name-link:hover {
+    text-decoration: underline;
+}
+
+.current__price {
+    font-size: 18px;
+    color: #FFFFFF;
+    opacity: 0.7;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+}
+
+.previous {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-weight: 600;
+    opacity: 0.5;
+}
+
+.previous__word {
+    font-size: 20px;
+}
+
+.previous__price {
+    font-size: 16px;
+}
+
+.before-previous {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+    font-weight: 600;
+    opacity: 0.3;
+}
+
+.before-previous__word {
+    font-size: 17px;
+}
+
+.before-previous__price {
+    font-size: 13px;
+}
+
+.archive {
+    margin: 40px 0 20px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+}
+
+.archive__title {
+    font-size: 22px;
+}
+
+.archive__subtitle,
+.archive__link {
+    font-family: 'IBM Plex Mono', monospace;
+    opacity: 0.5;
+}
+
+.archive__link:hover {
+    text-decoration: underline;
+}
+
+hr {
+    margin: 0 auto;
+    width: 100%;
+    min-width: 300px;
+    max-width: 600px;
+    height: 1px;
+    background-color: #5A9C5E;
+}
+
+.footer {
+    margin: 30px auto;
+    min-width: 300px;
+    max-width: 600px;
+    /*  height: auto; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.footer ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.footer__link {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer__link:hover {
+    text-decoration: underline;
+}
+
+#report {
+    color: #F80505;
+}
+
+/*** FOOTER PAGES ***/
+.footer-pages {
+    margin: 0 auto;
+    min-width: 300px;
+    max-width: 600px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.footer-pages__article {
+    margin-left: 10px;
+    padding: 0 15px;
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.footer-pages__article p {
+    margin-bottom: 10px;
+}
+
+.footer-pages__article a {
+    color: #5A9C5E;
+    text-decoration: none;
+}
+
+.footer-pages__article a:hover {
+    text-decoration: underline;
+}
+
+#report-form,
+#withdrawal__form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+#report-form input,
+#report-form select,
+#withdrawal__form input {
+    width: 100%;
+    height: 35px;
+    font-size: 18px;
+}
+
+#report-form textarea {
+    width: 100%;
+    height: 200px;
+    font-size: 18px;
+}
+
+#report-form button,
+#withdrawal__form button {
+    background-color: #000000;
+    border: 2px solid #5A9C5E;
+    border-radius: 3px;
+    width: 100%;
+    padding: 10px 0;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    transition: border-color 0.3s ease;
+    margin-top: 10px;
+}
+#withdrawal__form button {
+    margin-bottom: 30px;
+}
+#report-form button:hover,
+#withdrawal__form button:hover {
+    border-color: #F80505;
+}
+#withdrawal__form button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/*** END OF FOOTER PAGES ***/
+
+
+/*** REPLACING WORD MODAL ***/
+
+#word-modal {
+    width: 90%;
+    min-width: 10px;
+    max-width: 570px;
+    max-height: 90vh;
+    border: none;
+    outline: none;
+    border: 1px solid #5A9C5E;
+    border-radius: 10px;
+    padding: 25px 5px;
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.95) 30%, rgba(0, 0, 0, 0.7) 100%);
+    box-shadow: inset 0 0 10px rgba(90, 156, 94, 1);
+    opacity: 1;
+    color: #fff;
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease,
+        transform 0.4s ease,
+        display 0.4s allow-discrete,
+        overlay 0.4s allow-discrete;
+}
+
+#word-modal[open] {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@starting-style {
+    #word-modal[open] {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+}
+
+#word-modal::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.word-modal__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    padding: 0;
+    margin: 0;
+}
+
+.word-modal__word {
+    font-size: clamp(26px, 9.5vw, 60px);
+    font-weight: 600;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.word-modal__subtitle {
+    font-size: 16px;
+    font-weight: 600;
+    color: #009D0A;
+}
+
+.word-modal__name {
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.word-modal__name.linked {
+    text-decoration: underline;
+}
+
+.word-modal__price {
+    font-size: 18px;
+    color: #FFFFFF;
+    opacity: 0.7;
+}
+
+#word-modal__form {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+#word-modal__form input {
+    width: 100%;
+    height: 25px;
+}
+
+.warning {
+    color: #F80505;
+    font-size: 18px;
+    display: none;
+}
+
+.warning.visible {
+    display: block;
+}
+
+/* Checkboxes */
+.checkbox {
+    width: 100%;
+    display: inline-flex;
+    align-items: flex-start;
+    /* justify-content: flex-start; */
+    text-align: left;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+    font-family: sans-serif;
+}
+
+#word-modal__form input[type="checkbox"].checkbox__input {
+    /* Сбрасываем стандартный вид браузера */
+    appearance: none;
+    -webkit-appearance: none;
+    margin: 0;
+
+    /* Размеры и форма квадрата */
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 0px;
+
+    /* Цвета по умолчанию */
+    background-color: #ffffff;
+    border: 1px solid #F80505;
+
+    /* Центрирование галочки */
+    display: grid;
+    place-content: center;
+    transition: background-color 0.2s, border-color 0.2s;
+    cursor: pointer;
+}
+
+#word-modal__form input[type="checkbox"].checkbox__input:checked {
+    background-color: #000000;
+    border: 1px solid #5A9C5E;
+}
+
+/* Сама галочка через псевдоэлемент */
+.checkbox__input::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    transform: scale(0);
+    transition: transform 0.15s ease-in-out;
+
+    /* Цвет галочки (меняется здесь) */
+    background-color: #5A9C5E;
+
+    /* Форма аккуратной галочки */
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+/* Состояние при наведении */
+.checkbox__input:hover {
+    border-color: #5A9C5E;
+}
+
+.checkbox__input:checked::before {
+    transform: scale(1);
+}
+
+/* Подсветка при навигации с клавиатуры (Tab) */
+.checkbox__input:focus-visible {
+    outline: 2px solid #6366f1;
+    outline-offset: 2px;
+}
+
+/* Состояние: заблокирован (disabled) */
+.checkbox__input:disabled {
+    background-color: #f1f5f9;
+    border-color: #e2e8f0;
+    cursor: not-allowed;
+}
+
+
+#pay-btn,
+#cancel-btn {
+    width: 100%;
+    height: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #000000;
+    border: 2px solid #5A9C5E;
+    border-radius: 3px;
+}
+
+#cancel-btn,
+#pay-btn:hover {
+    border-color: #F80505;
+}
+
+#cancel-btn:hover {
+    border-color: #5A9C5E;
+    ;
+}
+#pay-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+/*** END OF REPLACING WORD MODAL ***/
+
+/** MEDIA **/
+@media(min-width: 480px) {
+    .title {
+        font-size: 20px;
+    }
+
+    .current__subtitle {
+        font-size: 23px;
+    }
+
+    @media(min-width: 480px) {
+        .current__name {
+            font-size: 29px;
+        }
+    }
+
+    .current__price {
+        font-size: 26px;
+    }
+}
+
+@media(min-width: 640px) {
+    .title {
+        font-size: 25px;
+    }
+
+    .current__subtitle {
+        font-size: 28px;
+    }
+
+    .current__name {
+        font-size: 33px;
+    }
+
+    .current__price {
+        font-size: 30px;
+    }
+
+    .previous__word {
+        font-size: 28px;
+    }
+
+    .previous__price {
+        font-size: 22px;
+    }
+
+    .before-previous__word {
+        font-size: 22px;
+    }
+
+    .before-previous__price {
+        font-size: 18px;
+    }
+
+    .archive__title {
+        font-size: 30px;
+    }
+
+    .archive__subtitle,
+    .archive__link {
+        font-size: 22px;
+    }
+}
+
+@media(min-width: 1200px) {
+    .archive {
+        margin: 20px 0 10px 0;
+        gap: 7px;
+    }
+}
+
+@media(min-width: 1600px) {
+    .archive {
+        margin: 40px 0 10px 0;
+        gap: 10px;
+    }
+}

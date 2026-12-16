@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>One word more</title>
+</head>
+
+<body>
+    <main class="footer-pages">
+        <div class="subwraper">
+            <section class="footer-pages__article">
+                <h1>Exercise Your Right of Withdrawal</h1>
+                <p>If you wish to exercise your right of withdrawal for a purchase made on OneWordMore, you can submit
+                    your request using the form below.</p>
+                <p>
+                    Please provide the information needed to identify your order and an email address where we can send
+                    confirmation of your request.
+
+                </p>
+                <p>
+                    You are not required to provide a reason for your withdrawal.
+                </p>
+
+                <form action=withdrawal.php" id="withdrawal__form" method="post">
+                    <label for="first-name"></label>
+                    <input type="text" name="first-name" id="first-name" placeholder="First name" required>
+                    <span class="warning" id="first-name-warning">Only Latin letters, apostrophes and tires are
+                        allowed</span>
+
+                    <label for="last-name"></label>
+                    <input type="text" name="last-name" id="last-name" placeholder="Last name" required>
+                    <span class="warning" id="last-name-warning">Only Latin letters, apostrophes and tires are
+                        allowed</span>
+
+                    <label for="reference"></label>
+                    <input type="text" name="reference" id="reference" placeholder="Your order reference" required>
+                    <span class="warning" id="reference-warning">Only Latin letters, numbers and tires are
+                        allowed</span>
+
+                    <label for="word-purchased"></label>
+                    <input type="text" name="word-purchased" id="word-purchased" placeholder="Word purchased" required>
+                    <span class="warning" id="word-warning">Only Latin letters and apostrophes are allowed</span>
+
+                    <label for="email-confirmation"></label>
+                    <input type="email" name="email-confirmation" id="email-confirmation"
+                        placeholder="Email for confirmation">
+                    <span class="warning" id="email-warning">Please enter a valid email</span>
+                    <button type="submit" id="withdrawal-send">Send request</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <hr>
+    <footer class="footer">
+        <ul>
+            <li><a href="about.html" class="footer__link">About</a></li>
+            <li><a href="how-it-works.html" class="footer__link">How it works</a></li>
+            <li><a href="archive.html" class="footer__link">Archive</a></li>
+            <li><a href="legal.html" class="footer__link">Legal</a></li>
+            <li><a href="privacy.html" class="footer__link">Privacy</a></li>
+            <li><a href="terms.html" class="footer__link">Terms & Conditions</a></li>
+            <li><a href="report.html" class="footer__link" id="report">Report a word</a></li>
+        </ul>
+    </footer>
+
+    <script src="assets/scripts/script.js" defer></script>
+
+</body>
+
+</html>
